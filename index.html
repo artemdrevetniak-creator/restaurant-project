@@ -10,22 +10,118 @@
 			href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
 			rel="stylesheet"
 		/>
+		<link rel="stylesheet" href="./src/css/style.min.css" />
 	</head>
 	<body>
-		<header>
-			<div class='container header__container'>
-				<a href="#">logo</a>
-				<nav>
-					<ul>
-						<li><a href="#"></a>link</li>
-						<li><a href="#"></a>link</li>
-						<li><a href="#"></a>link</li>
-						<li><a href="#"></a>link</li>
+		<header class="header">
+			<div class="container header__container">
+				<a href="#" class="header__logo">
+					<img src="./assets/images/logo.png" alt="" />
+				</a>
+				<nav class="header__nav">
+					<ul class="header__nav-list">
+						<li>
+							<a href="#home" class="header__nav-link nav-link">Home</a>
+						</li>
+						<li>
+							<a href="#about" class="header__nav-link nav-link">About</a>
+						</li>
+						<li>
+							<a href="#ingredients" class="header__nav-link nav-link"
+								>Ingredients</a
+							>
+						</li>
+						<li>
+							<a href="#menu" class="header__nav-link nav-link">Menu</a>
+						</li>
+						<li>
+							<a href="#reservation" class="header__nav-link nav-link"
+								>Reservation</a
+							>
+						</li>
+						<li>
+							<a href="#special" class="header__nav-link nav-link">Special</a>
+						</li>
 					</ul>
 				</nav>
+				<button class="header__menu" id="burger-menu">
+					<svg width="26" height="26" class="aside__burger-icon">
+						<use href="./assets/icons/icons.svg#icon-burger" />
+					</svg>
+				</button>
 			</div>
 		</header>
-		<main></main>
+		<aside class="aside" id="aside">
+			<div>
+				<img src="./assets/images/logo.png" alt="" />
+				<button class="aside__close" id="close-menu">
+					<svg width="26" height="26" class="aside__close-icon">
+						<use href="./assets/icons/icons.svg#icon-aside-close" />
+					</svg>
+				</button>
+			</div>
+
+			<p>
+				Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+				accusantium doloremque.
+			</p>
+			<address>
+				<a href="tel:+387648592568">+387648592568</a>
+				<a href="mailto:savory@example.com">savory@example.com</a>
+				<a href="https://maps.app.goo.gl/Ty272aVcUKQxXLvU6"
+					>Eighth Avenue 487, New York</a
+				>
+			</address>
+			<ul>
+				<li><img src="./assets/images/aside-1.jpg" alt="" /></li>
+				<li><img src="./assets/images/aside-2.jpg" alt="" /></li>
+				<li><img src="./assets/images/aside-3.jpg" alt="" /></li>
+				<li><img src="./assets/images/aside-4.jpg" alt="" /></li>
+				<li><img src="./assets/images/aside-5.jpg" alt="" /></li>
+				<li><img src="./assets/images/aside-6.jpg" alt="" /></li>
+			</ul>
+			<nav class="aside__nav">
+				<ul class="aside__nav-list">
+					<li>
+						<a href="#home" class="aside__nav-link nav-link">Home</a>
+					</li>
+					<li>
+						<a href="#about" class="aside__nav-link nav-link">About</a>
+					</li>
+					<li>
+						<a href="#ingredients" class="aside__nav-link nav-link"
+							>Ingredients</a
+						>
+					</li>
+					<li>
+						<a href="#menu" class="aside__nav-link nav-link">Menu</a>
+					</li>
+					<li>
+						<a href="#reservation" class="aside__nav-link nav-link"
+							>Reservation</a
+						>
+					</li>
+					<li>
+						<a href="#special" class="aside__nav-link nav-link">Special</a>
+					</li>
+				</ul>
+			</nav>
+		</aside>
+		<main>
+			<section class="home" id="home">
+				<div class="container home__container">
+					<p>tasty and crunchy</p>
+					<h1>Restaurant</h1>
+					<p>
+						Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+						eiusmod tempor incidition ullan amico laboris nisi ut aliquip ex ea
+						commodo condorico sed do eiusmod.
+					</p>
+					<a href="#menu">VIEW OUR MENU</a>
+				</div>
+			</section>
+		</main>
 		<footer></footer>
+		<script src="./script.js"></script>
 	</body>
 </html>
